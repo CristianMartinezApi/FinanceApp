@@ -1,0 +1,277 @@
+.page-title {
+  font-size: 32px;
+  color: var(--dark);
+  margin-bottom: 32px;
+}
+
+/* Card de Casal Ativo */
+.couple-active-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 48px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-hover);
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.couple-icon {
+  font-size: 64px;
+  margin-bottom: 24px;
+}
+
+.couple-active-card h2 {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.couple-info {
+  margin-bottom: 32px;
+}
+
+.partner-badge {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.couple-date {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.couple-features {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 24px;
+  border-radius: var(--border-radius);
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.couple-features h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.couple-features ul {
+  list-style: none;
+  padding: 0;
+}
+
+.couple-features li {
+  padding: 8px 0;
+  font-size: 16px;
+}
+
+/* Card de Pendente */
+.couple-pending-card {
+  background: white;
+  padding: 48px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.couple-pending-card h2 {
+  font-size: 28px;
+  color: var(--dark);
+  margin-bottom: 32px;
+}
+
+.invite-code-display {
+  margin-bottom: 32px;
+}
+
+.invite-code-display p {
+  font-size: 16px;
+  color: var(--gray);
+  margin-bottom: 16px;
+}
+
+.code-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background-color: var(--light);
+  padding: 20px;
+  border-radius: var(--border-radius);
+  border: 2px solid var(--primary-color);
+}
+
+.code {
+  font-size: 32px;
+  font-weight: 700;
+  font-family: "Courier New", monospace;
+  color: var(--primary-color);
+  letter-spacing: 4px;
+}
+
+.btn-copy {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: all 0.3s;
+}
+
+.btn-copy:hover {
+  background-color: #3a7bc8;
+  transform: scale(1.1);
+}
+
+.instructions {
+  background-color: #fff9e6;
+  padding: 24px;
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--warning-color);
+  text-align: left;
+}
+
+.instructions h4 {
+  font-size: 18px;
+  color: var(--dark);
+  margin-bottom: 16px;
+}
+
+.instructions ol {
+  padding-left: 20px;
+}
+
+.instructions li {
+  padding: 8px 0;
+  font-size: 15px;
+  color: var(--dark);
+}
+
+/* Opções de Vínculo */
+.couple-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.option-card {
+  background: white;
+  padding: 32px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.option-card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-4px);
+}
+
+.option-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.option-card h3 {
+  font-size: 20px;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.option-card p {
+  font-size: 14px;
+  color: var(--gray);
+  margin-bottom: 24px;
+}
+
+.code-input {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: "Courier New", monospace;
+}
+
+.invite-code-result {
+  margin-top: 24px;
+  padding: 20px;
+  background-color: #e8f5e9;
+  border-radius: var(--border-radius);
+}
+
+.invite-code-result p {
+  color: var(--success);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Card de Informações */
+.info-card {
+  background: white;
+  padding: 32px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+}
+
+.info-card h3 {
+  font-size: 20px;
+  color: var(--dark);
+  margin-bottom: 24px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  background-color: var(--light);
+  border-radius: var(--border-radius);
+}
+
+.info-emoji {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.info-item h4 {
+  font-size: 16px;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.info-item p {
+  font-size: 14px;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .couple-active-card,
+  .couple-pending-card {
+    padding: 32px 20px;
+  }
+
+  .couple-active-card h2 {
+    font-size: 24px;
+  }
+
+  .code {
+    font-size: 24px;
+  }
+
+  .couple-options-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
